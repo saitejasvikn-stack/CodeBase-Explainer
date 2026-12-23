@@ -1,0 +1,4 @@
+venv/
+db/
+repo.txt
+__pycache__/

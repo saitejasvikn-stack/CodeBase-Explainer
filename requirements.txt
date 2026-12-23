@@ -1,0 +1,6 @@
+langchain-chroma
+langchain-huggingface
+langchain-ollama
+langgraph
+sentence-transformers
+streamlit
